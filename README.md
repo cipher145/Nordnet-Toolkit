@@ -27,7 +27,7 @@ Most Nordnet-specific UI strings are defined in the UI_TEXT object in content.js
 Contributions for additional Nordnet language versions are welcome:
 Swedish (sv)
 Norwegian (no)
-Danish (da)
+Danish (da).
 
 ## Using the Extension
 Click the Nordnet Toolkit icon in the browser toolbar to open the control panel. 
