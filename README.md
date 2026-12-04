@@ -29,10 +29,6 @@ Swedish (sv)
 Norwegian (no)
 Danish (da).
 
-## Using the Extension
-Click the Nordnet Toolkit icon in the browser toolbar to open the control panel. 
-Each feature can be enabled or disabled independently.
-
 ## Privacy
 
 This extension:
@@ -69,6 +65,10 @@ The extention has been primarily tested with Brave. It is intended for Chromium-
 - Microsoft Edge: `edge://extensions`
 - Vivaldi: `chrome://extensions`
 - Opera: `chrome://extensions`
+
+## Using the Extension
+Click the Nordnet Toolkit icon in the browser toolbar to open the control panel. 
+Each feature can be enabled or disabled independently.
 
 ## Disclaimer 
 Nordnet Toolkit is an independent open-source project and is not affiliated with, endorsed by, sponsored by, or associated with Nordnet in any way. 
