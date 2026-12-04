@@ -41,7 +41,7 @@ This extension:
 
 ## Compatibility
 
-The extention has been primarily tested with Brave. It is intended for Chromium-based browsers, including:
+The extension has been primarily tested with Brave. It is intended for Chromium-based browsers, including:
 
 - Brave
 - Google Chrome
