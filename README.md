@@ -76,6 +76,16 @@ Nordnet Toolkit is an independent open-source project and is not affiliated with
 
 Use at your own risk. 
 
+## Limitations
+
+The extension relies on Nordnet's current UI structure. 
+Future changes to the Nordnet platform may affect some filtering features until a compatibility update is released.
+
+## Technical Notes
+
+Includes filtering features that rely on DOM text matching rather than stable component identifiers.
+Certain filters use broad DOM queries to maintain compatibility with dynamic Nordnet content.
+
 ## Changelog
 
 ### v1.0.0
@@ -88,6 +98,11 @@ Nordnet Social hiding
 Percentage value hiding
 Order depth panel hiding
 Independent on/off toggles for all features
+
+## Development Notes
+
+Generative AI tools were used to assist with code generation, refactoring, documentation, and testing. 
+The final design decisions, source code review, validation, and release process were performed solely by the project author.
 
 ## License 
 MIT License. See the LICENSE file for details.
