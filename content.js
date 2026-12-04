@@ -1,5 +1,9 @@
 (() => {
 
+/* ==========================================================
+   Localization
+   ========================================================== */
+
 const UI_TEXT = {
   fi: {
     socialJoin: "Liity keskusteluun Nordnet Socialissa",
@@ -19,7 +23,15 @@ const UI_TEXT = {
  * no: { ... }
  * da: { ... }
  */
-const TEXT = UI_TEXT.fi;
+const LANG = "fi";
+
+const TEXT =
+    UI_TEXT[LANG] ||
+    UI_TEXT.fi;
+
+/* ==========================================================
+   UI Styling
+   ========================================================== */
 
 function applyStyles(cfg) {
 
@@ -36,6 +48,10 @@ function applyStyles(cfg) {
       ? "html{filter:grayscale(100%)!important;}"
       : "";
 }
+
+/* ==========================================================
+   Nordnet Social Filtering
+   ========================================================== */
 
 function hideSocial() {
 
@@ -71,6 +87,10 @@ function hideSocial() {
     });
 }
 
+/* ==========================================================
+   Percentage Filtering
+   ========================================================== */
+
 function hidePercents() {
 
   const re =
@@ -98,6 +118,10 @@ function hidePercents() {
       }
     });
 
+/* ==========================================================
+   Browser Tab Title Cleanup
+   ========================================================== */
+
   cleanTitle();
 }
 
@@ -112,6 +136,10 @@ function cleanTitle() {
       .replace(/\s{2,}/g, " ")
       .trim();
 }
+
+/* ==========================================================
+   Order Book Filtering
+   ========================================================== */
 
 function hideDepth() {
 
@@ -138,6 +166,10 @@ function hideDepth() {
     });
 }
 
+/* ==========================================================
+   Main Execution
+   ========================================================== */
+
 function run() {
 
   chrome.storage.local.get(
@@ -162,9 +194,17 @@ function run() {
   );
 }
 
+/* ==========================================================
+   Initialization
+   ========================================================== */
+
 run();
 
 chrome.storage.onChanged.addListener(run);
+
+/* ==========================================================
+   Dynamic DOM Updates
+   ========================================================== */
 
 let pending = false;
 
@@ -188,6 +228,10 @@ new MutationObserver(() => {
     subtree: true
   }
 );
+
+/* ==========================================================
+   Title Updates
+   ========================================================== */
 
 const title = document.querySelector("title");
 
