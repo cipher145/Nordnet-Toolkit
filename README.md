@@ -1,6 +1,6 @@
 # Nordnet Toolkit
 
-Nordnet Toolkit is a browser extension for the Nordnet platform that reduces visual noise and removes attention-capturing UI elements.
+Nordnet Toolkit is a Chromium-based browser extension for the Nordnet platform that reduces visual noise and removes attention-capturing UI elements.
 Users can enable a grayscale mode and selectively hide Nordnet Social content, percentage changes, and order book panels that may distract from long-term financial decision-making.
 
 ## Before and After
